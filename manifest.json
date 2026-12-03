@@ -1,0 +1,19 @@
+{
+  "name": "Sĩ Vương Hoá Học — Hoá 12",
+  "short_name": "Sĩ Vương Hoá",
+  "description": "Sĩ Vương Hoá Học — Chiến dịch Vượt Ải, Question Rush, Solo & Đấu Đội Hoá 12",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090d1a",
+  "theme_color": "#090d1a",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
